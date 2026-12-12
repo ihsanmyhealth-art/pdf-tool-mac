@@ -1,0 +1,29 @@
+{
+  "name": "pdf-tool",
+  "version": "1.0.0",
+  "description": "PDF Tool Suite by Dr. Ihsan",
+  "author": "Dr. Ihsan",
+  "main": "main.js",
+  "scripts": {
+    "build:mac": "electron-builder --mac --universal --publish never"
+  },
+  "devDependencies": {
+    "electron": "45.7.0",
+    "electron-builder": "26.18.0"
+  },
+  "build": {
+    "appId": "com.local.pdftool",
+    "productName": "PDF Tool",
+    "files": [
+      "main.js",
+      "package.json",
+      "*.html"
+    ],
+    "mac": {
+      "identity": null,
+      "target": [
+        "dmg"
+      ]
+    }
+  }
+}
